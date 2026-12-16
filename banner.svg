@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="280" viewBox="0 0 1200 280" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1200" y2="280" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#09090b"/>
+      <stop offset="55%" stop-color="#111114"/>
+      <stop offset="100%" stop-color="#06281e"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="400" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#10b981"/>
+      <stop offset="100%" stop-color="#34d399"/>
+    </linearGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#27272a" stroke-width="0.75" opacity="0.45"/>
+    </pattern>
+  </defs>
+  <rect width="1200" height="280" rx="18" fill="url(#bg)"/>
+  <rect width="1200" height="280" rx="18" fill="url(#grid)"/>
+  <rect x="0.75" y="0.75" width="1198.5" height="278.5" rx="17.25" stroke="#27272a" stroke-width="1.5"/>
+
+  <!-- Subtle Emerald Glow -->
+  <circle cx="1020" cy="140" r="170" fill="#10b981" opacity="0.08"/>
+  <circle cx="180" cy="230" r="130" fill="#10b981" opacity="0.05"/>
+
+  <!-- Status Pill -->
+  <rect x="72" y="56" width="218" height="32" rx="16" fill="#064e3b" fill-opacity="0.45" stroke="#10b981" stroke-opacity="0.45"/>
+  <circle cx="92" cy="72" r="5" fill="#10b981"/>
+  <text x="108" y="77" fill="#a7f3d0" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="13" font-weight="600" letter-spacing="0.6">MONKEYTOOLS · WINDOWS</text>
+
+  <!-- Main Title -->
+  <text x="72" y="148" fill="#fafafa" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="56" font-weight="800" letter-spacing="-1">TIOXMOGGER</text>
+  <rect x="72" y="166" width="120" height="4" rx="2" fill="url(#accent)"/>
+
+  <!-- Subtitle -->
+  <text x="72" y="206" fill="#a1a1aa" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="20" font-weight="400">Aplicativos portáteis, rápidos e diretos ao ponto — sem login, sem conta e sem complicação.</text>
+
+  <!-- Right Emblem -->
+  <g transform="translate(975, 72)">
+    <rect width="136" height="136" rx="28" fill="#18181b" stroke="#27272a" stroke-width="1.5"/>
+    <path d="M40 48L68 32L96 48V88L68 104L40 88V48Z" fill="#09090b" stroke="#10b981" stroke-width="2.5"/>
+    <path d="M40 48L68 64L96 48M68 64V104" stroke="#10b981" stroke-width="2.5" stroke-linecap="round"/>
+  </g>
+</svg>
