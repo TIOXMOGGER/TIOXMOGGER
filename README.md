@@ -30,38 +30,26 @@
 > Clique em qualquer seção abaixo para abrir ou recolher os detalhes.
 
 <details open>
-<summary><strong>[01] Filosofia da Casa — "Não sei programar nada, mas uso IA e funciona kkk"</strong></summary>
-<br />
-
-| Pergunta | Realidade |
-| :--- | :--- |
-| **Você programa na mão?** | Não sei programar nada. Uso Inteligência Artificial pra absolutamente tudo: ideia, código, tela, correção, teste e até este perfil. |
-| **Mas funciona mesmo?** | Funciona de verdade. Eu testo tudo como usuário real, mando a IA arrumar o que não gostei e só publico quando fica redondo. |
-| **Por que esse perfil existe?** | Para guardar meus programas em um lugar limpo onde eu e meus amigos conseguimos baixar e usar sem depender de ninguém. |
-
-</details>
-
-<details>
-<summary><strong>[02] MonkeyBox (v2.6.0) — A caixa onde ficam todos os meus projetos</strong></summary>
+<summary><strong>[01] MonkeyBox (v2.6.0) — A caixa onde ficam todos os meus projetos</strong></summary>
 <br />
 
 | Função | Como funciona |
 | :--- | :--- |
 | **Abrir e usar** | Não pede conta, login nem chave. Baixou o `MonkeyBox.exe`, abriu e já mostra tudo o que está disponível. |
 | **Um lugar só** | Em vez de ficar mandando vários links soltos, todos os meus projetos atuais e futuros aparecem lá dentro para instalar com 1 clique. |
-| **Atualização direta** | Sempre que eu inventar um projeto novo com IA, ele entra direto na lista do MonkeyBox automaticamente. |
+| **Atualização direta** | Sempre que sair um projeto novo, ele entra direto na lista do MonkeyBox automaticamente. |
 
 **[Baixar MonkeyBox.exe (5.08 MB — Última Versão)](https://github.com/TIOXMOGGER/monkey-box/releases/latest)**
 
 </details>
 
 <details>
-<summary><strong>[03] Espaço de Novos Projetos — Próximas invenções movidas a IA</strong></summary>
+<summary><strong>[02] Espaço de Novos Projetos — Próximos lançamentos do catálogo</strong></summary>
 <br />
 
 Este espaço é modular. Cada nova ferramenta criada vai direto para o catálogo do **MonkeyBox** e pode ganhar uma aba própria aqui:
 
-- `Slot #02` — *Aguardando a próxima ideia aleatória que vou mandar a IA construir*
+- `Slot #02` — *Reservado para o próximo aplicativo do catálogo*
 - `Slot #03` — *Reservado para futuros projetos e utilitários para amigos*
 
 <details>
@@ -69,7 +57,7 @@ Este espaço é modular. Cada nova ferramenta criada vai direto para o catálogo
 
 ```markdown
 <details>
-<summary><strong>[04] Nome do Projeto (v1.0.0)</strong> — Resumo curto do que ele faz</summary>
+<summary><strong>[03] Nome do Projeto (v1.0.0)</strong> — Resumo curto do que ele faz</summary>
 <br />
 
 - **O que faz:** Explicação direta da utilidade do programa.
