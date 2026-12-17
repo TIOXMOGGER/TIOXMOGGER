@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="224" viewBox="0 0 1000 224" fill="none">
+  <rect width="1000" height="224" fill="#0d1117"/>
+  <rect x="20" y="10" width="960" height="204" rx="14" fill="#161b22" stroke="#30363d" stroke-width="1.2"/>
+
+  <!-- Left Content -->
+  <rect x="44" y="34" width="44" height="44" rx="11" fill="#0f2d1a" stroke="#238636" stroke-width="1.2"/>
+  <path d="M56 49L66 43L76 49V63L66 69L56 63V49Z" stroke="#3fb950" stroke-width="2"/>
+  <path d="M56 49L66 55L76 49M66 55V69" stroke="#3fb950" stroke-width="2"/>
+
+  <text x="102" y="54" fill="#e6edf3" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="22" font-weight="800">MonkeyBox</text>
+  <rect x="234" y="37" width="58" height="22" rx="11" fill="#0f2d1a" stroke="#238636" stroke-width="1"/>
+  <text x="246" y="52" fill="#3fb950" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11" font-weight="600">v2.6.0</text>
+  <text x="102" y="74" fill="#8b949e" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11.5">Central de Aplicativos · 5.08 MB · Windows</text>
+
+  <text x="44" y="108" fill="#8b949e" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14.5">O programa principal onde ficam todos os projetos. Abra, veja o catálogo atualizado,</text>
+  <text x="44" y="130" fill="#8b949e" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14.5">baixe as ferramentas com 1 clique e mantenha tudo organizado sem precisar de login.</text>
+
+  <!-- Feature Pills -->
+  <rect x="44" y="156" width="136" height="28" rx="7" fill="#21262d" stroke="#30363d" stroke-width="1"/>
+  <text x="58" y="174" fill="#e6edf3" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11">✓ Sem Conta/Chave</text>
+
+  <rect x="190" y="156" width="154" height="28" rx="7" fill="#21262d" stroke="#30363d" stroke-width="1"/>
+  <text x="204" y="174" fill="#e6edf3" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11">✓ Catálogo ao Vivo</text>
+
+  <rect x="354" y="156" width="196" height="28" rx="7" fill="#238636"/>
+  <text x="374" y="174" fill="#ffffff" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="700">Baixar MonkeyBox.exe ↗</text>
+
+  <!-- Right Mini App UI Mockup -->
+  <rect x="630" y="28" width="326" height="168" rx="10" fill="#0d1117" stroke="#30363d" stroke-width="1"/>
+  <rect x="630" y="28" width="326" height="26" rx="10" fill="#1c2128"/>
+  <circle cx="646" cy="41" r="4" fill="#3fb950"/>
+  <text x="658" y="45" fill="#e6edf3" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10.5" font-weight="600">MonkeyBox v2.6.0 · Hub</text>
+  <rect x="876" y="34" width="66" height="14" rx="7" fill="#0f2d1a"/>
+  <text x="886" y="44" fill="#3fb950" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="8.5">● Online</text>
+
+  <!-- Mini Project Card inside Mockup -->
+  <rect x="646" y="66" width="142" height="114" rx="8" fill="#161b22" stroke="#30363d" stroke-width="1"/>
+  <text x="658" y="86" fill="#e6edf3" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" font-weight="700">MonkeyX</text>
+  <text x="658" y="101" fill="#8b949e" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="9.5">v2.5.0 · Vídeo &amp; MP3</text>
+  <rect x="658" y="114" width="90" height="5" rx="2.5" fill="#21262d"/>
+  <rect x="658" y="125" width="110" height="5" rx="2.5" fill="#21262d"/>
+  <rect x="658" y="148" width="118" height="22" rx="5" fill="#e6edf3"/>
+  <text x="684" y="162" fill="#0d1117" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="9.5" font-weight="700">▶ Iniciar App</text>
+
+  <!-- Mini Next Slot inside Mockup -->
+  <rect x="800" y="66" width="140" height="114" rx="8" fill="#0d1117" stroke="#30363d" stroke-width="1" stroke-dasharray="4 4"/>
+  <text x="832" y="120" fill="#6e7681" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10">+ Novo App</text>
+  <text x="826" y="136" fill="#6e7681" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="8.5">Slot Automático</text>
+</svg>
